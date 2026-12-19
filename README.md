@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="root@kean:~$ whoami: Kean, Cybersecurity Analyst and Threat Intelligence Analyst" width="100%"/>
+![image alt](https://github.com/Kean232/Kean232/blob/55e1d00df8dd0c3d90c615698d1915527399457b/banner%20(1).svg)
 
 # 👋 Hey, I'm **Kean**
 
