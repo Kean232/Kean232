@@ -56,7 +56,6 @@ Add a project like this:
 
 I share my thoughts, opinions and ideas mainly focusing on Cybersecurity but also on the entire field of Technology & AI. These blogs are a 100% handwritten and free of any AI slop that you might be seeing quite often during these interesting times. 
 
-## <a name="-happy-hacking"></a><img src="./profile/brand/bar.svg" height="22" alt=""> 💚 Happy Hacking
 
 Open an issue, send a PR, or connect with me on [LinkedIn](https://www.linkedin.com/in/kean-pereira-6203402a3/).
 
