@@ -54,7 +54,7 @@ Add a project like this:
 
 **📝 Blog:** [Kean on Blogger](https://www.blogger.com/profile/05395476877885129924)
 
-I write about cybersecurity, threat intelligence, and using automation to make security work faster and smarter.
+I share my thoughts, opinions and ideas mainly focusing on Cybersecurity but also on the entire field of Technology & AI. These blogs are a 100% handwritten and free of any AI slop that you might be seeing quite often during these interesting times. 
 
 ## <a name="-happy-hacking"></a><img src="./profile/brand/bar.svg" height="22" alt=""> 💚 Happy Hacking
 
