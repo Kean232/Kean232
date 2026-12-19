@@ -6,7 +6,7 @@
 
 **Cybersecurity Analyst · Threat Intelligence Analyst**
 
-I aim to bring innovation and solutions into cybersecurity through automation.
+I use this as a means to document all the steps taken in my career as a cybersecurity professional in a rather interesting way. 
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=34D399)](https://www.linkedin.com/in/kean-pereira-6203402a3/)
 [![Blogger](https://img.shields.io/badge/-Blogger-0F172A?style=for-the-badge&logo=blogger&logoColor=34D399)](https://www.blogger.com/profile/05395476877885129924)
