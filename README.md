@@ -1,6 +1,6 @@
 <div align="center">
 
-![image alt](https://github.com/Kean232/Kean232/blob/55e1d00df8dd0c3d90c615698d1915527399457b/banner%20(1).svg)
+![image alt](https://github.com/Kean232/Kean232/blob/89ee27e10095f18912fbc41000d9c70271a85c96/banner%201.svg)
 
 # 👋 Hey, I'm **Kean**
 
