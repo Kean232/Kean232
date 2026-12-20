@@ -4,7 +4,7 @@
 
 # 👋 Hey, I'm **Kean**
 
-**Cybersecurity Analyst · Threat Intelligence Analys**
+**Cybersecurity Analyst · Threat Intelligence Analyst**
 
 This is where I document my work in cybersecurity: hands-on projects across Threat Intelligence all the way to GRC.
 
