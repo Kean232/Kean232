@@ -61,7 +61,7 @@ Replace a "Coming soon" line with a project like this:
 
 **📝 Blog:** [Kean on Blogger](https://www.blogger.com/profile/05395476877885129924)
 
-I share my thoughts, opinions and ideas, mainly on cybersecurity but also on technology and AI more broadly. These posts are 100% handwritten, free of the AI slop you see so often these days.
+I share my thoughts, opinions and ideas mainly focusing on Cybersecurity but also on the entire field of Technology & AI. These blogs are a 100% handwritten and free of any AI slop that you might be seeing quite often during these interesting times. 
 
 Open an issue, send a PR, or connect with me on [LinkedIn](https://www.linkedin.com/in/kean-pereira-6203402a3/).
 
