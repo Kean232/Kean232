@@ -25,7 +25,8 @@ Each section below holds a completed project from that area of cybersecurity.
 
 ### 🕵️ Threat Intelligence
 
-- 🚧 **Coming soon**
+- **[ShadowTrace: APT Forecasting Tool](https://github.com/Kean232/APT-Prediction-Tool)**: R Shiny platform that turns AlienVault OTX threat intelligence into forecasts of future APT activity, explainable adversary risk scores and a threat map of the countries forecast to be targeted next.
+  <sub>🧰 R · Shiny · Prophet / ETS · Plotly · Docker · AlienVault OTX · MITRE ATT&CK</sub>
 
 ### 🎯 VAPT
 
